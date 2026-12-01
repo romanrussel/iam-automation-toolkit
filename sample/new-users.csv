@@ -1,0 +1,4 @@
+FirstName,LastName,Department,Title,Groups
+Jane,Doe,Finance,Accountant,Finance-Users;VPN-Users
+Sam,Lee,IT,Help Desk Technician,IT-Support;VPN-Users
+Maria,Garcia,HR,HR Specialist,HR-Users
